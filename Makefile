@@ -2,7 +2,7 @@ CXX = g++
 CXXFLAGS = -std=c++20 -Wall -Wextra -Wpedantic -I include
 
 TARGET = cs_alg
-SOURCES = main.cpp src/sorting.cpp
+SOURCES = test/sorting_tests.cpp src/sorting.cpp
 
 OBJECTS = $(SOURCES:.cpp=.o)
 
